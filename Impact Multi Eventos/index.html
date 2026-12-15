@@ -348,6 +348,8 @@
       font-size: 14px;
       color: var(--slate-600);
       margin-bottom: 20px;
+      text-align: justify;
+      hyphens: auto;
     }
     .section-lead strong {
       color: var(--navy-900);
@@ -443,6 +445,8 @@
       margin-bottom: 9px;
       font-size: 13.5px;
       color: var(--slate-700);
+      text-align: justify;
+      hyphens: auto;
     }
     .dot-list li:last-child { margin-bottom: 0; }
     .dot-list li::before {
@@ -931,6 +935,8 @@
       font-size: 12.8px;
       color: var(--slate-700);
       line-height: 1.48;
+      text-align: justify;
+      hyphens: auto;
     }
 
     .form-error-banner {
@@ -2192,7 +2198,7 @@
           doc.setTextColor.apply(doc, color || SLATE);
           const lines = doc.splitTextToSize(text, contentW);
           ensureSpace(lines.length * 4.5 + 3);
-          doc.text(lines, margin, y);
+          doc.text(text, margin, y, { maxWidth: contentW, align: 'justify' });
           y += lines.length * 4.4 + 2.5;
         }
 
