@@ -1279,7 +1279,7 @@
         <div class="meta-box">
           <div class="meta-label">Cliente / Operação</div>
           <div class="meta-value">IMPACT MULTI EVENTOS</div>
-          <div class="meta-sub">Locação/Montagem de Estruturas Temporárias e Soluções para Eventos. Qualidade e Segurança • (21) 98264-4183</div>
+          <div class="meta-sub">Prod 2 Go Produções e Eventos LTDA • CNPJ 24.064.312/0001-27<br />Locação/Montagem de Estruturas Temporárias e Soluções para Eventos. Qualidade e Segurança • (21) 98264-4183</div>
         </div>
         <div class="meta-box">
           <div class="meta-label">Engenharia &amp; Desenvolvimento</div>
@@ -1883,8 +1883,8 @@
               <input type="text" id="cargoSignatario" placeholder="Ex.: Sócio-Proprietário / Diretor" required />
             </div>
             <div class="form-field">
-              <label for="cnpjEmpresa">CNPJ da IMPACT MULTI EVENTOS <span class="field-hint">(opcional se não tiver em mãos)</span></label>
-              <input type="text" id="cnpjEmpresa" inputmode="numeric" maxlength="18" placeholder="00.000.000/0000-00" />
+              <label for="cnpjEmpresa">CNPJ da Contratante <span class="field-hint">(Prod 2 Go Produções e Eventos LTDA / Impact Multi Eventos)</span></label>
+              <input type="text" id="cnpjEmpresa" inputmode="numeric" maxlength="18" value="24.064.312/0001-27" placeholder="00.000.000/0000-00" />
             </div>
             <div class="form-field">
               <label for="emailSignatario">E-mail para envio do contrato <span class="req">*</span></label>
@@ -2250,7 +2250,7 @@
 
         // Caixa de metadados (4 colunas)
         const metaItems = [
-          ['CLIENTE', 'IMPACT MULTI EVENTOS', 'Locação/Montagem de Estruturas Temporárias e Soluções para Eventos • (21) 98264-4183'],
+          ['CLIENTE', 'IMPACT MULTI EVENTOS', 'Prod 2 Go Produções e Eventos LTDA • CNPJ 24.064.312/0001-27 • (21) 98264-4183'],
           ['DESENVOLVEDORA', 'BOAZ Soluções (Boaz 360)', 'CNPJ 68.206.255/0001-49'],
           ['GOVERNANÇA', 'NEXO & SEG', 'Frente 01 • Direção e Controle'],
           ['ESCOPO BASE', '6 Módulos Integrados', '28 colaboradores + frota']
@@ -2457,7 +2457,7 @@
         y += 20;
 
         paragraph(
-          'Pelo presente Termo de Aceite Técnico, o(a) signatário(a) abaixo identificado(a), representando a empresa IMPACT MULTI EVENTOS, declara ter lido integralmente a Proposta Técnica Ref. BOAZ-ERP-IME-2026 apresentada pela BOAZ Soluções Tecnológicas e Empresariais (CNPJ 68.206.255/0001-49), manifestando seu DE ACORDO formal com o escopo dos 6 (seis) módulos integrados, arquitetura tecnológica, cronograma de implantação (20 semanas), valor de R$ 40.000,00 (R$ 10.000,00 à vista na assinatura do contrato e R$ 30.000,00 integrais na entrega do produto, via PIX no CNPJ 68.206.255/0001-49 da contratada BOAZ Soluções) e sustentação mensal de R$ 200,00 após 12 meses da entrega (com reajuste anual em comum acordo e infraestrutura/e-mail/APIs por conta da contratante), autorizando o imediato prosseguimento para formalização do contrato definitivo e início da Fase 01 (Diagnóstico Profundo).',
+          'Pelo presente Termo de Aceite Técnico, o(a) signatário(a) abaixo identificado(a), representando a empresa Prod 2 Go Produções e Eventos LTDA (nome fantasia IMPACT MULTI EVENTOS, CNPJ ' + (dados.cnpj || '24.064.312/0001-27') + '), declara ter lido integralmente a Proposta Técnica Ref. BOAZ-ERP-IME-2026 apresentada pela BOAZ Soluções Tecnológicas e Empresariais (CNPJ 68.206.255/0001-49), manifestando seu DE ACORDO formal com o escopo dos 6 (seis) módulos integrados, arquitetura tecnológica, cronograma de implantação (20 semanas), valor de R$ 40.000,00 (R$ 10.000,00 à vista na assinatura do contrato e R$ 30.000,00 integrais na entrega do produto, via PIX no CNPJ 68.206.255/0001-49 da contratada BOAZ Soluções) e sustentação mensal de R$ 200,00 após 12 meses da entrega (com reajuste anual em comum acordo e infraestrutura/e-mail/APIs por conta da contratante), autorizando o imediato prosseguimento para formalização do contrato definitivo e início da Fase 01 (Diagnóstico Profundo).',
           9.4,
           NAVY_DARK
         );
@@ -2467,7 +2467,7 @@
         doc.setFillColor.apply(doc, LIGHT_BG);
         doc.setDrawColor.apply(doc, BORDER);
         const infoRows = [
-          ['Empresa / Contratante:', 'IMPACT MULTI EVENTOS' + (dados.cnpj ? '  |  CNPJ: ' + dados.cnpj : '')],
+          ['Empresa / Contratante:', 'Prod 2 Go Produções e Eventos LTDA (IMPACT MULTI EVENTOS)  |  CNPJ: ' + (dados.cnpj || '24.064.312/0001-27')],
           ['Nome do Signatário:', dados.nome],
           ['CPF do Signatário:', dados.cpf],
           ['Cargo / Função:', dados.cargo],
